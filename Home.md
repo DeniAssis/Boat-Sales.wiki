@@ -138,3 +138,6 @@ plt.title('Material Types', fontsize=14)
 ##print('                   Products with higher Quantity of Sales')
 plt.xlabel('Quantity')
 plt.ylabel('Material')
+
+
+
